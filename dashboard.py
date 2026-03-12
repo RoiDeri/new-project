@@ -5,7 +5,7 @@ import pandas as pd
 
 # Example data
 df = pd.DataFrame({
-    "Category": ["A", "B", "C", "D"],
+    "Category": ["a", "b", "c", "d"],
     "Values": [24, 17, 46, 9]
 })
 
